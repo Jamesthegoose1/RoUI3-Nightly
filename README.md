@@ -2,10 +2,8 @@
 
 # RoUI3
 
-[![Install](https://img.shields.io/badge/install-roui3-brightgreen?style=for-the-badge&link=https%3A%2F%2Fcreate.roblox.com%2Fstore%2Fasset%2F11798243393%2FRoUI3)](https://create.roblox.com/store/asset/11798243393/RoUI3)
-![Version](https://img.shields.io/badge/version-2.0.0-blueviolet?style=for-the-badge&link=https%3A%2F%2Fcreate.roblox.com%2Fstore%2Fasset%2F11798243393%2FRoUI3)
-![GitHub last commit](https://img.shields.io/github/last-commit/astrealrblx/roui3?style=for-the-badge)
 
+[![Nightly Build](https://img.shields.io/github/actions/workflow/status/Jamesthegoose1/RoUI3-Nightly/nightly.yml?branch=master&label=nightly%20build&style=flat-square)](https://github.com/Jamesthegoose1/RoUI3-Nightly/actions/workflows/nightly.yml)
 
 Create beautiful animations for your Roblox GUIs with RoUI3, a user-friendly and feature-rich Roblox Studio plugin.
 > [!IMPORTANT]
