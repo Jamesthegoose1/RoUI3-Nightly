@@ -4,6 +4,8 @@
 
 
 [![Nightly Build](https://img.shields.io/github/actions/workflow/status/Jamesthegoose1/RoUI3-Nightly/nightly.yml?branch=master&label=nightly%20build&style=flat-square)](https://github.com/Jamesthegoose1/RoUI3-Nightly/actions/workflows/nightly.yml)
+[![Nightly Release](https://img.shields.io/github/v/release/Jamesthegoose1/RoUI3-Nightly?include_prereleases&label=release&style=flat-square)](https://github.com/Jamesthegoose1/RoUI3-Nightly/releases/tag/nightly)
+[![Downloads](https://img.shields.io/github/downloads/Jamesthegoose1/RoUI3-Nightly/nightly/total?style=flat-square)](https://github.com/Jamesthegoose1/RoUI3-Nightly/releases/tag/nightly)
 
 Create beautiful animations for your Roblox GUIs with RoUI3, a user-friendly and feature-rich Roblox Studio plugin.
 > [!IMPORTANT]
