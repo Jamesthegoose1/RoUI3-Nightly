@@ -19,8 +19,7 @@ RoUI3's primary plugin widget is known as the Timeline. The Timeline allows you 
 
 ## Installation
 
-You can grab it in the latest nightly publishing and just slide the rbxmx straight into your local plugins folder for studio!
-[Releases](https://github.com/Jamesthegoose1/RoUI3-Nightly/releases/tag/nightly)
+You can grab it in the latest [nightly publishing](https://github.com/Jamesthegoose1/RoUI3-Nightly/releases/tag/nightly) and just slide the rbxmx straight into your local plugins folder for studio!
 
 ## Using the RoUI3 Animation Module
 
