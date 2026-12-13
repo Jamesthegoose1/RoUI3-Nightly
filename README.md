@@ -8,7 +8,11 @@
 
 
 Create beautiful animations for your Roblox GUIs with RoUI3, a user-friendly and feature-rich Roblox Studio plugin.
-
+> [!IMPORTANT]
+> This is a not actively maintained fork of RoUi3 that was made to be built nightly instead of people having
+> to pay for a $6.99 plugin that was last updated a year ago of writing this. Don’t expect me to update this
+> to a more recent version as I am not thinking of maintaining. Feel free to copy the GitHub action if you
+> want to update it yourself.
 ## Timeline Overview
 RoUI3's primary plugin widget is known as the Timeline. The Timeline allows you to animate your GUIs with precision and speed while still maintaining quality.
 
