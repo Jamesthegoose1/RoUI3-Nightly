@@ -1,0 +1,49 @@
+name: Nightly Release
+
+on:
+  schedule:
+    # Runs daily at 5:00 AM UTC (12:00 AM EST)
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Setup Rokit
+        uses: paradoxum-games/setup-rokit@v3
+
+      - name: Compile roblox-ts
+        run: npx rbxtsc
+
+      - name: Build .rbxmx with Rojo
+        run: |
+          mkdir -p build
+          rojo build default.project.json -o build/RoUI3-Nightly.rbxmx
+
+      - name: Publish Nightly Release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: nightly
+          name: RoUI3 Nightly
+          target_commitish: ${{ github.sha }}
+          prerelease: true
+          make_latest: false
+          files: build/RoUI3-Nightly.rbxmx
+          fail_on_unmatched_files: true
