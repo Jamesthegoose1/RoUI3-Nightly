@@ -19,7 +19,8 @@ RoUI3's primary plugin widget is known as the Timeline. The Timeline allows you 
 
 ## Installation
 
-You can purchase the latest stable release of RoUI3 directly from the Roblox marketplace [here](https://www.roblox.com/library/11798243393/RoUI3). Purchasing it from the marketplace is recommended as it's cheap, will automatically update, and helps support me.
+You can grab it in the latest nightly publishing and just slide the rbxmx straight into your local plugins folder for studio!
+[![Nightly Release](https://img.shields.io/github/v/release/Jamesthegoose1/RoUI3-Nightly?include_prereleases&label=release&style=flat-square)](https://github.com/Jamesthegoose1/RoUI3-Nightly/releases/tag/nightly)
 
 ## Using the RoUI3 Animation Module
 
