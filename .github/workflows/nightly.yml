@@ -27,7 +27,7 @@ jobs:
         run: npm ci
 
       - name: Setup Rokit
-        uses: paradoxum-games/setup-rokit@v3
+        uses: CompeyDev/setup-rokit@v0.2.1
 
       - name: Compile roblox-ts
         run: npx rbxtsc
